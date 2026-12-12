@@ -1,0 +1,116 @@
+[saved] none_20261212_235005.npz | 71 frames | 17.4 fps | L 0%  R 0%  both 0%
+[saved] none_20261212_235014.npz | 68 frames | 16.6 fps | L 0%  R 0%  both 0%
+[saved] none_20261212_235022.npz | 59 frames | 14.3 fps | L 100%  R 100%  both 100%
+[saved] none_20261212_235034.npz | 72 frames | 17.6 fps | L 0%  R 0%  both 0%
+[saved] rat_20261212_235117.npz | 57 frames | 13.9 fps | L 23%  R 61%  both 23%
+[saved] rat_20261212_235127.npz | 54 frames | 13.1 fps | L 57%  R 87%  both 57%
+[deleted] rat_20261212_235127.npz
+[saved] rat_20261212_235136.npz | 61 frames | 14.8 fps | L 54%  R 52%  both 52%
+[deleted] rat_20261212_235136.npz
+[saved] rat_20261212_235144.npz | 57 frames | 13.8 fps | L 5%  R 28%  both 4%
+[deleted] rat_20261212_235144.npz
+[saved] rat_20261212_235152.npz | 71 frames | 17.5 fps | L 0%  R 0%  both 0%
+[deleted] rat_20261212_235152.npz
+[saved] rat_20261212_235201.npz | 73 frames | 17.8 fps | L 0%  R 0%  both 0%
+[saved] rat_20261212_235209.npz | 55 frames | 13.4 fps | L 100%  R 100%  both 100%
+[saved] rat_20261212_235218.npz | 72 frames | 17.4 fps | L 0%  R 0%  both 0%
+[deleted] rat_20261212_235218.npz
+[saved] rat_20261212_235227.npz | 64 frames | 15.6 fps | L 41%  R 42%  both 41%
+[deleted] rat_20261212_235227.npz
+[saved] rat_20261212_235235.npz | 73 frames | 17.6 fps | L 0%  R 0%  both 0%
+[deleted] rat_20261212_235235.npz
+[saved] rat_20261212_235243.npz | 73 frames | 17.7 fps | L 0%  R 0%  both 0%
+[deleted] rat_20261212_235243.npz
+[saved] rat_20261212_235251.npz | 61 frames | 14.9 fps | L 3%  R 2%  both 0%
+[deleted] rat_20261212_235251.npz
+[saved] rat_20261212_235300.npz | 72 frames | 17.4 fps | L 0%  R 0%  both 0%
+[deleted] rat_20261212_235300.npz
+[saved] rat_20261212_235309.npz | 65 frames | 16.0 fps | L 43%  R 46%  both 43%
+[deleted] rat_20261212_235309.npz
+[saved] rat_20261212_235317.npz | 72 frames | 17.6 fps | L 0%  R 0%  both 0%
+[deleted] rat_20261212_235317.npz
+[saved] rat_20261212_235325.npz | 76 frames | 18.7 fps | L 0%  R 0%  both 0%
+[deleted] rat_20261212_235325.npz
+[saved] rat_20261212_235356.npz | 54 frames | 13.2 fps | L 98%  R 100%  both 98%
+[saved] ox_20261212_235414.npz | 71 frames | 17.4 fps | L 0%  R 0%  both 0%
+[deleted] ox_20261212_235414.npz
+[saved] ox_20261212_235514.npz | 54 frames | 13.3 fps | L 96%  R 96%  both 93%
+[saved] ox_20261212_235523.npz | 72 frames | 17.5 fps | L 0%  R 0%  both 0%
+[deleted] ox_20261212_235523.npz
+[saved] ox_20261212_235546.npz | 73 frames | 17.6 fps | L 0%  R 0%  both 0%
+[deleted] ox_20261212_235546.npz
+[saved] ox_20261212_235619.npz | 74 frames | 18.1 fps | L 0%  R 0%  both 0%
+[deleted] ox_20261212_235619.npz
+[saved] ox_20261212_235638.npz | 74 frames | 18.1 fps | L 0%  R 0%  both 0%
+[deleted] ox_20261212_235638.npz
+[saved] ox_20261212_235657.npz | 61 frames | 15.0 fps | L 0%  R 2%  both 0%
+[saved] ox_20261212_235706.npz | 62 frames | 15.2 fps | L 0%  R 0%  both 0%
+[deleted] ox_20261212_235706.npz
+[deleted] ox_20261212_235657.npz
+[saved] ox_20261212_235720.npz | 65 frames | 15.9 fps | L 2%  R 0%  both 0%
+[saved] ox_20261212_235813.npz | 53 frames | 13.0 fps | L 100%  R 100%  both 100%
+[saved] ox_20261212_235821.npz | 55 frames | 13.3 fps | L 98%  R 100%  both 98%
+[saved] tiger_20261212_235834.npz | 52 frames | 12.6 fps | L 100%  R 100%  both 100%
+[saved] tiger_20261212_235842.npz | 53 frames | 12.8 fps | L 100%  R 100%  both 100%
+[saved] tiger_20261212_235851.npz | 53 frames | 13.0 fps | L 100%  R 100%  both 100%
+[saved] tiger_20261212_235859.npz | 51 frames | 12.3 fps | L 100%  R 100%  both 100%
+[saved] hare_20261212_235950.npz | 54 frames | 13.0 fps | L 100%  R 100%  both 100%
+[saved] hare_20261212_235957.npz | 55 frames | 13.3 fps | L 100%  R 100%  both 100%
+[saved] hare_20261213_000005.npz | 53 frames | 12.8 fps | L 100%  R 100%  both 100%
+[saved] hare_20261213_000013.npz | 52 frames | 12.7 fps | L 100%  R 98%  both 98%
+[saved] dragon_20261213_000026.npz | 56 frames | 13.7 fps | L 70%  R 68%  both 68%
+[deleted] dragon_20261213_000026.npz
+[saved] dragon_20261213_000034.npz | 52 frames | 12.6 fps | L 100%  R 100%  both 100%
+[saved] dragon_20261213_000042.npz | 67 frames | 16.3 fps | L 18%  R 18%  both 18%
+[deleted] dragon_20261213_000042.npz
+[saved] dragon_20261213_000050.npz | 49 frames | 12.0 fps | L 100%  R 100%  both 100%
+[saved] dragon_20261213_000059.npz | 51 frames | 12.5 fps | L 100%  R 100%  both 100%
+[saved] dragon_20261213_000108.npz | 53 frames | 12.9 fps | L 100%  R 100%  both 100%
+[saved] snake_20261213_000125.npz | 51 frames | 12.5 fps | L 100%  R 100%  both 100%
+[saved] snake_20261213_000132.npz | 51 frames | 12.5 fps | L 100%  R 100%  both 100%
+[saved] snake_20261213_000140.npz | 54 frames | 12.9 fps | L 100%  R 100%  both 100%
+[saved] snake_20261213_000148.npz | 50 frames | 12.2 fps | L 100%  R 98%  both 98%
+[saved] horse_20261213_000202.npz | 60 frames | 14.6 fps | L 62%  R 62%  both 62%
+[deleted] horse_20261213_000202.npz
+[saved] horse_20261213_000211.npz | 54 frames | 13.1 fps | L 100%  R 100%  both 100%
+[saved] horse_20261213_000219.npz | 51 frames | 12.5 fps | L 100%  R 100%  both 100%
+[saved] horse_20261213_000227.npz | 55 frames | 13.4 fps | L 76%  R 76%  both 76%
+[saved] horse_20261213_000235.npz | 50 frames | 12.3 fps | L 100%  R 100%  both 100%
+[saved] ram_20261213_000349.npz | 55 frames | 13.5 fps | L 100%  R 100%  both 100%
+[saved] ram_20261213_000357.npz | 53 frames | 12.9 fps | L 98%  R 98%  both 98%
+[saved] ram_20261213_000405.npz | 53 frames | 12.9 fps | L 100%  R 100%  both 100%
+[saved] ram_20261213_000414.npz | 54 frames | 13.3 fps | L 100%  R 100%  both 100%
+[saved] monkey_20261213_000428.npz | 52 frames | 12.6 fps | L 92%  R 90%  both 85%
+[saved] monkey_20261213_000436.npz | 51 frames | 12.4 fps | L 88%  R 100%  both 88%
+[saved] monkey_20261213_000444.npz | 53 frames | 13.0 fps | L 100%  R 98%  both 98%
+[saved] monkey_20261213_000451.npz | 54 frames | 13.2 fps | L 48%  R 100%  both 48%
+[deleted] monkey_20261213_000451.npz
+[saved] monkey_20261213_000500.npz | 55 frames | 13.5 fps | L 98%  R 100%  both 98%
+[saved] bird_20261213_000514.npz | 52 frames | 12.7 fps | L 100%  R 100%  both 100%
+[deleted] bird_20261213_000514.npz
+[saved] bird_20261213_000532.npz | 53 frames | 13.0 fps | L 100%  R 100%  both 100%
+[saved] bird_20261213_000540.npz | 53 frames | 12.9 fps | L 100%  R 100%  both 100%
+[saved] bird_20261213_000548.npz | 51 frames | 12.4 fps | L 100%  R 100%  both 100%
+[saved] bird_20261213_000556.npz | 50 frames | 12.0 fps | L 100%  R 100%  both 100%
+[saved] dog_20261213_000609.npz | 55 frames | 13.5 fps | L 100%  R 80%  both 80%
+[saved] dog_20261213_000616.npz | 53 frames | 12.8 fps | L 100%  R 100%  both 100%
+[saved] dog_20261213_000624.npz | 53 frames | 12.8 fps | L 96%  R 96%  both 96%
+[saved] dog_20261213_000632.npz | 53 frames | 13.0 fps | L 81%  R 81%  both 81%
+[saved] boar_20261213_000644.npz | 75 frames | 18.2 fps | L 3%  R 0%  both 0%
+[deleted] boar_20261213_000644.npz
+[saved] boar_20261213_000653.npz | 55 frames | 13.3 fps | L 35%  R 82%  both 31%
+[deleted] boar_20261213_000653.npz
+[saved] boar_20261213_000701.npz | 49 frames | 12.0 fps | L 96%  R 92%  both 90%
+[saved] boar_20261213_000710.npz | 55 frames | 13.4 fps | L 95%  R 49%  both 45%
+[deleted] boar_20261213_000710.npz
+[saved] boar_20261213_000718.npz | 52 frames | 12.7 fps | L 88%  R 77%  both 67%
+[deleted] boar_20261213_000718.npz
+[saved] boar_20261213_000726.npz | 56 frames | 13.6 fps | L 100%  R 88%  both 88%
+[saved] boar_20261213_000735.npz | 52 frames | 12.8 fps | L 75%  R 81%  both 63%
+[deleted] boar_20261213_000735.npz
+[saved] boar_20261213_000743.npz | 58 frames | 14.1 fps | L 48%  R 59%  both 48%
+[deleted] boar_20261213_000743.npz
+[saved] boar_20261213_000751.npz | 56 frames | 13.3 fps | L 55%  R 88%  both 50%
+[deleted] boar_20261213_000751.npz
+[saved] boar_20261213_000759.npz | 54 frames | 13.1 fps | L 98%  R 93%  both 93%
+[saved] boar_20261213_000808.npz | 53 frames | 12.9 fps | L 92%  R 91%  both 83%

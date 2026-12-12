@@ -1,0 +1,16 @@
+# Python 3.10
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-python==4.11.0.86
+opencv-contrib-python==4.11.0.86
+protobuf==4.25.3
+torch>=2.2
+pandas
+scipy
+matplotlib
+pillow
+tqdm
+imageio-ffmpeg
+# 수업 제공 참고 코드(p1, p4)에서만 사용
+pytubefix==10.2.1
+viser

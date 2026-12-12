@@ -35,6 +35,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 import p1_3_handsign_post_processing as pp  # noqa: E402
+import p8_experiments as E  # noqa: E402
 from p3_handsign_train import HandSignMLP  # noqa: E402
 from utils.handsign_features import POSE_ELBOW, POSE_WRIST, frame_features  # noqa: E402
 
@@ -54,12 +55,39 @@ SEAL_KR = {
     "snake": "뱀", "horse": "말", "ram": "양", "monkey": "원숭이", "bird": "닭", "dog": "개", "boar": "돼지",
 }
 NONE_LABEL = "none"
-DEFAULT_MODEL = ROOT / "checkpoints" / "handsign_mlp.pth"
+DEFAULT_MODEL = ROOT / "checkpoints" / "final_E9.pth"
 FONT_PATHS = ["C:/Windows/Fonts/malgunbd.ttf", "C:/Windows/Fonts/malgun.ttf"]
 
 mp_holistic = mp.solutions.holistic
 mp_draw = mp.solutions.drawing_utils
 rng = np.random.default_rng()
+
+
+def load_classifier(path):
+    """
+    체크포인트 → (labels, fn).  fn(norm (1,2,21,3), mask (1,2), pose (33,4), center, size) → 확률 (C,)
+    final_E9.pth 등 p9 가 저장한 최종 모델과, 예전 handsign_mlp*.pth 를 모두 지원한다.
+    """
+    ck = torch.load(path, map_location="cpu")
+    labels = ck["labels"]
+    if "config" in ck:                                       # 최종 모델: ActionMLP + 손끝 거리 특징
+        cfg = E.EXPERIMENTS[ck["config"]]
+        net = E.ActionMLP(input_size=ck["state_dict"]["network.1.weight"].shape[1], num_classes=len(labels))
+        if cfg.get("dropout"):
+            net = E.with_dropout(net, cfg["dropout"])
+        feats = lambda norm, mask, pose, center, size: E.add_features(
+            norm.reshape(1, 1, 126).astype(np.float32), cfg.get("feat"))
+    else:                                                    # 예전 모델
+        net = HandSignMLP(ck["feature_dim"], len(labels))
+        feats = lambda norm, mask, pose, center, size: frame_features(
+            norm.reshape(1, 42, 3), mask, pp.normalize_arm(pose[None], center, size) if ck["use_arm"] else None)
+    net.load_state_dict(ck["state_dict"])
+    net.eval()
+
+    def classify(norm, mask, pose, center, size):
+        with torch.no_grad():
+            return torch.softmax(net(torch.from_numpy(feats(norm, mask, pose, center, size))), 1)[0].numpy()
+    return labels, classify
 
 
 # ============================================================
@@ -500,13 +528,9 @@ def main():
     except (AttributeError, ValueError):
         pass
 
-    ckpt = torch.load(args.model, map_location="cpu")
-    labels, use_arm = ckpt["labels"], ckpt["use_arm"]
-    model = HandSignMLP(ckpt["feature_dim"], len(labels))
-    model.load_state_dict(ckpt["state_dict"])
-    model.eval()
+    labels, classify = load_classifier(args.model)
     none_onehot = np.eye(len(labels))[labels.index(NONE_LABEL)]
-    print(f"Model: {Path(args.model).name} | {len(labels)} classes | arm features: {use_arm}")
+    print(f"Model: {Path(args.model).name} | {len(labels)} classes")
     for j in JUTSUS.values():
         print(f"  {j['name']}: " + " → ".join(SEAL_KR[s] for s in j["seals"]))
 
@@ -563,10 +587,7 @@ def main():
             mask = ~np.isnan(clean[:, :, 0, 0])
             if mask.all():
                 norm, center, size = pp.normalize(clean)
-                arm = pp.normalize_arm(pose[None], center, size) if use_arm else None
-                x = frame_features(norm.reshape(1, 42, 3), mask, arm)
-                with torch.no_grad():
-                    probs = torch.softmax(model(torch.from_numpy(x)), 1)[0].numpy()
+                probs = classify(norm, mask, pose, center, size)
             else:
                 probs = none_onehot   # 두 손이 다 있어야 인으로 판단
 

@@ -1,0 +1,14 @@
+exp,change,input,train_acc,val_clip,val_sd,dev_clip,dev_sd,none_fp,none_samples
+E0,"baseline: body pose, 30-frame window",30x99,0.760,0.383,0.049,0.111,0.011,0.000,30
+E1,input -> raw hand keypoints,30x126,0.978,0.767,0.042,0.411,0.068,0.000,60
+E2,+ post-processing & normalization,30x126,1.000,0.950,0.017,0.584,0.020,0.000,60
+E3,window -> single frame,1x126,0.990,0.917,0.000,0.621,0.039,0.122,77
+E4,+ mirror augmentation,1x126,0.997,0.958,0.000,0.705,0.042,0.190,77
+E5a,E4 + class-weighted loss,1x126,0.993,0.950,0.017,0.700,0.036,0.236,77
+E5b,"E4, no none class (conf. reject)",1x126,1.000,0.950,0.017,0.811,0.031,0.748,77
+E5c,E4 + none relabel rule,1x126,0.998,0.950,0.017,0.732,0.031,0.252,77
+E6a,E4 + inter-hand tip distances,1x151,0.993,0.958,0.000,0.721,0.059,0.268,77
+E6b,E4 + tip dist. + finger extension,1x161,0.990,0.958,0.000,0.716,0.020,0.257,77
+E6c,E6a + yaw/pitch augmentation,1x151,0.995,0.958,0.000,0.726,0.039,0.275,77
+E7a,E6c + coordinate noise/scale/roll,1x151,0.993,0.958,0.000,0.732,0.031,0.252,77
+E7b,E7a + dropout 0.3,1x151,0.993,0.958,0.000,0.747,0.049,0.239,77

@@ -1,0 +1,5 @@
+model,config,dev_in_training,acc,sd,acc_detected,acc_mirrored,none_fp,none_samples
+E0,E0,False,0.138,0.021,0.143,,0.000,2
+E4,E4,False,0.804,0.010,0.839,0.817,0.000,59
+E7b,E7b,False,0.842,0.017,0.878,0.846,0.000,59
+E9,E7b,True,0.921,0.016,0.961,0.917,0.000,59
