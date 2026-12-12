@@ -11,6 +11,6 @@ matplotlib
 pillow
 tqdm
 imageio-ffmpeg
-# 수업 제공 참고 코드(p1, p4)에서만 사용
+# only for the provided reference code (p1, p4)
 pytubefix==10.2.1
 viser

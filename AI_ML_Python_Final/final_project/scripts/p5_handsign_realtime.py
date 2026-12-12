@@ -56,7 +56,10 @@ SEAL_KR = {
 }
 NONE_LABEL = "none"
 DEFAULT_MODEL = ROOT / "checkpoints" / "final_E9.pth"
-FONT_PATHS = ["C:/Windows/Fonts/malgunbd.ttf", "C:/Windows/Fonts/malgun.ttf"]
+FONT_PATHS = ["C:/Windows/Fonts/malgunbd.ttf", "C:/Windows/Fonts/malgun.ttf",
+              "/System/Library/Fonts/AppleSDGothicNeo.ttc",               # macOS
+              "/usr/share/fonts/truetype/nanum/NanumGothicBold.ttf",      # Linux (fonts-nanum)
+              "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"]
 
 mp_holistic = mp.solutions.holistic
 mp_draw = mp.solutions.drawing_utils
